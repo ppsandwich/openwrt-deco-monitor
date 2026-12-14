@@ -1,0 +1,6 @@
+{
+  "deco-monitor": {
+    "description": "Read cached Deco mesh status",
+    "read": {"ubus": {"deco": ["status"]}}
+  }
+}

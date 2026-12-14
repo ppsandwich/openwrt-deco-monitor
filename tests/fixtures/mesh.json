@@ -1,0 +1,5 @@
+[
+  {"mac":"02-00-00-00-00-01","nickname":"Example office","device_model":"XE75Pro","device_ip":"192.0.2.10","software_ver":"example 1","role":"master","group_status":"connected","inet_status":"offline","connection_type":[]},
+  {"mac":"02-00-00-00-00-02","custom_nickname":"RXhhbXBsZSBnYXJhZ2U=","device_model":"X55","device_ip":"192.0.2.11","software_ver":"example 2","role":"slave","group_status":"connected","connection_type":["band2_4","band5"],"signal_strength":{"band2_4":"-41","band5":-54}},
+  {"mac":"02-00-00-00-00-03","nickname":"Example bedroom","device_model":"X50Pro","device_ip":"192.0.2.12","software_ver":"example 3","role":"slave","group_status":"connected","connection_type":["band5"],"signal_level":{"band5":3}}
+]
